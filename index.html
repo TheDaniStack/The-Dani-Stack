@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Daniel Umukoro - Frontend Developer Portfolio showcasing web projects built with HTML, CSS and JavaScript">
+
+    <link rel="stylesheet" href="style.css">
+    <title>The Dani Stack</title>
+
+    <!--bootstrap-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="icon" type="image/png" href="images/my-logo.png">
+</head>
+<body class="light-mode">
+    <!--Header section-->
+    <header>
+        <div class="logo">
+            <img src="images/my-logo2.png" alt="Dani Stack developer Logo">
+        </div>
+        <nav class="hamBurger">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="header-buttons">
+            <button class="theme-btn">
+                <i id="sunFill" class="bi bi-sun-fill"></i>
+            </button>
+
+            <button class="hamburger">
+                <i id="hamburger-icon" class="bi bi-list"></i>
+            </button>
+        </div>
+
+    </header>
+    <!--Hero section-->
+    <main class="main">
+        <section id="home" class="hero-section reveal">
+
+            <div class="hero-content">
+                <h1>Hi, I'm Daniel Umukoro</h1>
+                <h2>Frontend Developer | Aspiring Full-Stack Developer</h2>
+                <p>I'm a frontend developer passionate about creating responsive and user-friendly websites. I'm currently expanding my skills toward full-stack development while building modern web experiences with HTML, CSS and JavaScript</p>
+
+                <!--buttons-->
+                <button class="view-projects">View Projects</button>
+                <button class="contact-me">Contact Me</button>
+            </div>
+        </section>
+        <!--About section-->
+        <section id="about" class="about-section">
+            <h2>About Me</h2>
+            <p>My journey into technology started with my curiosity about computers, games, and applications. In 2023, after completing my JS3 examination, I became interested in learning how games were created. While searching on YouTube, I discovered something that changed my perspective: coding.</p>
+
+            <p>During that time, I was staying with my uncle, who is a programmer. He introduced me to the world of programming, explained how software is built, and taught me about different programming languages. I decided to begin my programming journey with Python and started learning the fundamentals.</p>
+
+            <p>As I continued learning, I became interested in app development. However, due to hardware limitations with my laptop, I was unable to fully explore some technologies like Kivy. This led me to discover web development, where I found a new passion for creating websites and digital experiences.</p>
+
+            <p>My learning journey has not always been straightforward. I faced challenges such as technical limitations, inconsistent learning periods, laptop issues, and electricity problems. However, these experiences helped me become more determined and taught me the importance of persistence.</p>
+
+            <p>After completing my SS3 examination, I became more focused and committed to improving my skills. I am currently developing my abilities as a frontend developer while working toward my goal of becoming a full-stack web developer.</p>
+
+            <p>I enjoy building modern, responsive, and user-friendly websites, and I am constantly learning new technologies to improve my skills and create better digital experiences.</p>
+
+            <div class="about-info">
+
+                <div class="info-box">
+                    <h4>Currently</h4>
+                    <p>Frontend Development</p>
+                </div>
+
+                <div class="info-box">
+                    <h4>Learning</h4>
+                    <p>JavaScript, React, Backend Development</p>
+                </div>
+
+                <div class="info-box">
+                    <h4>Goal</h4>
+                    <p>Full-Stack Developer</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!--skills-->
+        <section id="skills" class="skill-section reveal">
+
+            <h2>Skills</h2>
+
+            <div class="skills-container">
+
+                <div class="skill-card">
+                    <h3>Frontend</h3>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                    </ul>
+                </div>
+
+
+                <div class="skill-card">
+                    <h3>Tools</h3>
+                    <ul>
+                        <li>Git</li>
+                        <li>GitHub</li>
+                        <li>VS Code</li>
+                    </ul>
+                </div>
+
+
+                <div class="skill-card">
+                    <h3>Currently Learning</h3>
+                    <ul>
+                        <li>React</li>
+                        <li>Python</li>
+                        <li>Backend Development</li>
+                        <li>SQL</li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </section>
+        <!--projects-->
+        <section id="projects" class="project-section reveal">
+            <h2>Projects</h2>
+            <div class="project-card">
+
+                <div class="card-images">
+                    <img src="images/taskora-pc.png" alt="Taskora Desktop">
+                    <img src="images/taskora-phone.png" alt="Taskora Phone">
+                </div>
+
+                <div class="card-info">
+                    <h3>Taskora</h3>
+                    <p>A modern task management web application that allows users to create, edit, delete, sort, and manage tasks with data stored locally.</p>
+                    <h3>Technologies</h3>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                        <li>Local Storage</li>
+                    </ul>
+                    <a class="demo-btn" href="https://thedanistack.github.io/taskora/" target="_blank">
+                        <button>Live Demo</button>
+                    </a>
+                </div>
+                
+            </div>
+
+            <div class="project-card">
+
+                <div class="card-images">
+                    <img src="images/eatwithberry-pc.png" alt="Eat With Berry Desktop">
+                <img src="images/eatwithberry-phone.png" alt="Eat With Berry Phone">
+                </div>
+
+                <div class="card-info">
+                    <h3>Eat With Berry</h3>
+                    <p>A responsive restaurant website designed to showcase a restaurant's menu, services, and contact information with a modern user interface.</p>
+                    <h3>Technologies</h3>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                    </ul>
+                    <a href="https://thedanistack.github.io/eat-with-berry/" target="_blank">
+                        <button>Live Demo</button>
+                    </a>
+                </div>
+                
+            </div>
+
+        </section>
+
+        <!--contact-->
+        <section id="contact" class="contact-section reveal">
+            <h2>Contact Me</h2>
+            <h3>Phone:</h3>
+            <p>
+                <i class="bi bi-telephone-fill"></i><a href="tel:+2348149149027">08149149027</a>
+            </p>
+
+            <div class="preferred-contact">
+                <i class="fa-brands fa-whatsapp"></i>
+                <div>
+                    <h3>Preferred Contact</h3>
+                    <a href="https://wa.me/2348149149027">Message me on WhatsApp</a>
+                    <p>Fastest way to reach me</p>
+                </div>
+            </div>
+
+            <h3>Email:</h3>
+            <p>
+                <i class="bi bi-envelope-fill"></i><a href="mailto:umukorodaniel8609@gmail.com">umukorodaniel8609@gmail.com</a>
+            </p>
+        </section>
+        
+
+    </main>
+
+    <!--footer-->
+    <footer>
+        <p>&copy; <span class="year"></span> Dani Stack. All rights reserved</p>
+    </footer>
+    
+
+    <!--Javascript-->
+    <script src="index.js">
+        <!--testing-->
+        if(localStorage.getItem("theme") === "dark"){
+        document.documentElement.classList.remove("light-mode");
+        }
+    </script>
+</body>
+</html>
