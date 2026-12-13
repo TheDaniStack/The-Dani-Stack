@@ -37,12 +37,11 @@
                 <i id="hamburger-icon" class="bi bi-list"></i>
             </button>
         </div>
-
     </header>
+
     <!--Hero section-->
     <main class="main">
         <section id="home" class="hero-section reveal">
-
             <div class="hero-content">
                 <h1>Hi, I'm Daniel Umukoro</h1>
                 <h2>Frontend Developer | Aspiring Full-Stack Developer</h2>
@@ -53,6 +52,7 @@
                 <button class="contact-me">Contact Me</button>
             </div>
         </section>
+
         <!--About section-->
         <section id="about" class="about-section">
             <h2>About Me</h2>
@@ -69,7 +69,6 @@
             <p>I enjoy building modern, responsive, and user-friendly websites, and I am constantly learning new technologies to improve my skills and create better digital experiences.</p>
 
             <div class="about-info">
-
                 <div class="info-box">
                     <h4>Currently</h4>
                     <p>Frontend Development</p>
@@ -84,17 +83,14 @@
                     <h4>Goal</h4>
                     <p>Full-Stack Developer</p>
                 </div>
-
             </div>
         </section>
 
         <!--skills-->
         <section id="skills" class="skill-section reveal">
-
             <h2>Skills</h2>
 
             <div class="skills-container">
-
                 <div class="skill-card">
                     <h3>Frontend</h3>
                     <ul>
@@ -103,7 +99,6 @@
                         <li>JavaScript</li>
                     </ul>
                 </div>
-
 
                 <div class="skill-card">
                     <h3>Tools</h3>
@@ -114,7 +109,6 @@
                     </ul>
                 </div>
 
-
                 <div class="skill-card">
                     <h3>Currently Learning</h3>
                     <ul>
@@ -124,9 +118,7 @@
                         <li>SQL</li>
                     </ul>
                 </div>
-
             </div>
-
         </section>
 
         <!--projects-->
@@ -134,7 +126,6 @@
             <h2>Projects</h2>
 
             <div class="project-card">
-
                 <div class="card-images">
                     <img src="images/taskora-pc.png" alt="Taskora Desktop">
                     <img src="images/taskora-phone.png" alt="Taskora Phone">
@@ -150,15 +141,13 @@
                         <li>JavaScript</li>
                         <li>Local Storage</li>
                     </ul>
-                    <a class="demo-btn" href="https://thedanistack.github.io/taskora/" target="_blank">
+                    <a class="demo-btn" href="https://thedanistack.github.io/taskora/" target="_blank" rel="noopener noreferrer">
                         <button>Live Demo</button>
                     </a>
                 </div>
-                
             </div>
 
             <div class="project-card">
-
                 <div class="card-images">
                     <img src="images/eatwithberry-pc.png" alt="Eat With Berry Desktop">
                     <img src="images/eatwithberry-phone.png" alt="Eat With Berry Phone">
@@ -173,26 +162,22 @@
                         <li>CSS</li>
                         <li>JavaScript</li>
                     </ul>
-                    <a href="https://thedanistack.github.io/eat-with-berry/" target="_blank">
+                    <a href="https://thedanistack.github.io/eat-with-berry/" target="_blank" rel="noopener noreferrer">
                         <button>Live Demo</button>
                     </a>
                 </div>
-                
             </div>
 
             <div class="project-card">
-
                 <div class="card-images">
                     <img src="images/dani-co.png" alt="Dani & CO Website">
                 </div>
 
                 <div class="card-info">
-                    <h3>Dani & CO</h3>
-
+                    <h3>Dani &amp; CO</h3>
                     <p>A Flask-based business ordering system where customers can browse products, select sizes, manage a cart, and place orders through WhatsApp.</p>
 
                     <h3>Technologies</h3>
-
                     <ul>
                         <li>HTML</li>
                         <li>CSS</li>
@@ -202,13 +187,34 @@
                         <li>Local Storage</li>
                     </ul>
 
-                    <a href="https://dani-co-order-system.onrender.com/" target="_blank">
+                    <a href="https://dani-co-order-system.onrender.com/" target="_blank" rel="noopener noreferrer">
                         <button>Live Demo</button>
                     </a>
                 </div>
-
             </div>
 
+            <!--Melody Lifestyle project-->
+            <div class="project-card">
+                <div class="card-images melody-preview">
+                    <img src="images/melody-lifestyle-phone.png" alt="Melody Lifestyle and Support Services website on mobile">
+                </div>
+
+                <div class="card-info">
+                    <h3>Melody Lifestyle &amp; Support Services</h3>
+                    <p>A responsive business website for a lifestyle and support services company, presenting its home services, personal assistance, daycare and childcare offerings.</p>
+
+                    <h3>Technologies</h3>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                    </ul>
+
+                    <a href="https://thedanistack.github.io/melody-lifestyle/" target="_blank" rel="noopener noreferrer">
+                        <button>Live Demo</button>
+                    </a>
+                </div>
+            </div>
         </section>
 
         <!--contact-->
@@ -233,22 +239,14 @@
                 <i class="bi bi-envelope-fill"></i><a href="mailto:umukorodaniel8609@gmail.com">umukorodaniel8609@gmail.com</a>
             </p>
         </section>
-        
-
     </main>
 
     <!--footer-->
     <footer>
         <p>&copy; <span class="year"></span> Dani Stack. All rights reserved</p>
     </footer>
-    
 
     <!--Javascript-->
-    <script src="index.js">
-        <!--testing-->
-        if(localStorage.getItem("theme") === "dark"){
-        document.documentElement.classList.remove("light-mode");
-        }
-    </script>
+    <script src="index.js"></script>
 </body>
 </html>
