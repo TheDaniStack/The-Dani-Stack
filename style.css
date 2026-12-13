@@ -17,7 +17,7 @@
     --accent-color: #0284c7;
     --button-text: #ffffff;
     --muted-text: #475569;
-    --menu-color: #e2e8f0
+    --menu-color: #e2e8f0;
 }
 
 * {
@@ -55,7 +55,6 @@ header{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    /*testing*/
     position: sticky;
     top: 0;
     z-index: 1000;
@@ -115,9 +114,6 @@ nav a.active {
     align-items: center;
     text-align: center;
     padding: 80px 10%;
-    background-color: var(--section-color);
-
-    /*testing*/
     background:
     linear-gradient(
     135deg,
@@ -192,7 +188,6 @@ nav a.active {
     margin-bottom: 10px;
 }
 
-
 /*buttons*/
 .view-projects{
     background-color: var(--accent-color);
@@ -260,10 +255,24 @@ nav a.active {
 .card-images img{
     width: 250px;
     border-radius: 15px;
-    /*testing*/
     height: 180px;
     object-fit: cover;
 }
+
+/*Melody mobile screenshot: preserve the full tall screenshot instead of cropping it*/
+.melody-preview{
+    flex: 0 0 230px;
+    justify-content: center;
+}
+.card-images.melody-preview img{
+    display: block;
+    width: 100%;
+    max-width: 230px;
+    height: auto;
+    max-height: 470px;
+    object-fit: contain;
+}
+
 .card-info{
     flex: 1;
 }
@@ -369,6 +378,7 @@ footer p{
     font-size: 1.1rem;
     font-weight: bold;
 }
+
 /*logo*/
 .logo img{
     height: 50px;
@@ -376,7 +386,6 @@ footer p{
 }
 
 /*key frames animation*/
-
 @keyframes slideUp{
     from{
         opacity: 0;
@@ -388,8 +397,7 @@ footer p{
     }
 }
 
-
-/* phones*/
+/*phones*/
 @media (max-width: 768px){
     header{
         padding: 20px 5%;
@@ -442,7 +450,8 @@ footer p{
         display: flex;
         width: 100%;
     }
-    /*skills */
+
+    /*skills*/
     .skills-container{
         flex-direction: column;
     }
@@ -464,6 +473,19 @@ footer p{
         max-width: 300px;
     }
 
+    /*Keep the Melody phone screenshot tall and fully visible on mobile*/
+    .melody-preview{
+        flex: 0 0 auto;
+        width: 100%;
+    }
+    .card-images.melody-preview img{
+        width: 100%;
+        max-width: 280px;
+        height: auto;
+        max-height: 520px;
+        object-fit: contain;
+    }
+
     /*contact*/
     .contact-section{
         width: 90%;
@@ -478,6 +500,7 @@ footer p{
     .contact-section p{
         font-size: 1rem;
     }
+
     /*footer*/
     footer{
         padding: 25px 5%;
